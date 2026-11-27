@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Profile photo placeholder">
+  <defs>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2" fill="#1B4DFF" opacity="0.25"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="500" fill="#E9E5D6"/>
+  <rect width="400" height="500" fill="url(#dots)"/>
+
+  <!-- geometric portrait silhouette -->
+  <g>
+    <circle cx="200" cy="185" r="85" fill="#1B4DFF"/>
+    <path d="M60 500 C60 360 130 320 200 320 C270 320 340 360 340 500 Z" fill="#141414"/>
+    <!-- lime accent shapes -->
+    <rect x="290" y="60" width="70" height="70" fill="#C6FF00" transform="rotate(15 325 95)"/>
+    <circle cx="70" cy="90" r="34" fill="none" stroke="#1B4DFF" stroke-width="10"/>
+  </g>
+
+  <!-- label -->
+  <rect x="0" y="430" width="400" height="70" fill="#141414"/>
+  <text x="200" y="472" text-anchor="middle"
+        font-family="Arial Black, Arial, sans-serif"
+        font-size="26" fill="#F4F1E8" letter-spacing="6">CJB</text>
+  <text x="200" y="492" text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="12" fill="#C6FF00" letter-spacing="4">PROFILE PHOTO</text>
+</svg>
